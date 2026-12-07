@@ -62,3 +62,8 @@ Se ve que el juego puede volverse interesante sin embargo hace falta alguna estr
 
 #### Commit 10
 + Se agrega sistema de Dash con Cooldown del jugado, paa el movimiento hacia la izquieda y derecha
+
+#### Commit 11
++ Se modifica el pack de vida para que funcione cómo un hijo de la clase Item
++ Se agrega un fab al juego con imágenes de las naves enemigas y del jugador.
++ Se corrige la posición de la luz general.
